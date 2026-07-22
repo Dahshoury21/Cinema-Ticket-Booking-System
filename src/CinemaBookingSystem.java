@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class CinemaBookingSystem {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -79,7 +79,7 @@ public class Main {
     }
 
     public static void bookSeat(char[][] seats, Scanner scanner) {
-        System.out.print("Enter seat number to book (e.g., row and seat like 12 for row 1 seat 2): ");
+        System.out.print("Enter seat number to book ( row and seat like 12 for row 1 seat 2): ");
         int seatInput = scanner.nextInt();
 
         int row = seatInput / 10;
